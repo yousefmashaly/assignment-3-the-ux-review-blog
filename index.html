@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The UX Review</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="media.css">
+</head>
+<body>
+   <div class="contanir">
+
+    <div class="contanirheader">
+        <header class="width-section">
+            <div class="navbar display-flex-between items-center width-section">
+
+                <h2 class="logo">The UX <span>Review</span></h2>
+
+                <ul style="background-color: var(--bac-card);" class="display-flex-between">
+                    <li><a href="#hero-section">home</a></li>
+                    <li><img src="icons/star-solid-full.png" alt="stra icon"></li>
+                    <li><a href="#articales-section">latest articles</a></li>
+                    <li><img src="icons/star-solid-full.png" alt="stra icon"></li>
+                    <li><a href="#authors-section">authors</a></li>
+                    <li><img src="icons/star-solid-full.png" alt="stra icon"></li>
+                    <li><a href="#communty-section">community</a></li>
+                </ul>
+                 
+                <label for="bt-dark" class="bt-dark"><img src="icons/moon-regular-full.svg" alt=""></label>
+                <input hidden  type="checkbox" id="bt-dark">
+                <label for="bt-ul"><img src="icons/bars-solid-full.svg" alt=""></label>
+                <input hidden type="checkbox" id="bt-ul">
+
+                <button class="bt-nav">subscribe now</button>
+            </div>
+        </header>
+
+        <section class="hero-section width-section" id="hero-section">
+            <div class="hero display-flex-between">
+
+                <div class="content">
+
+                    <span style="color: var(--txt-author);"><img src="icons/fire-solid-full.svg" alt="fire-icon"> TRENDING NOW</span>
+
+                    <div class="title-hero">
+                        <h1 id="h1-title-hero" class="tit1">BRUTAL</h1>
+                        <h1 style="color: red;" class="tit2">THOUGHTS</h1>
+                        <h1 style="color: rgb(73, 180, 222);" class="tit3">BOLD IDEAS</h1>
+                    </div>
+
+                    <p class="p-hero">Raw, unfiltered content about tech, design, and culture. No sugar-coating, just pure truth that hits different.</p>
+
+                    <div class="bt-hero">
+                        <button id="bt-start"><img src="icons/rocket-solid-full.png" alt="start-icon"> start reading</button>
+                        <button id="bt-watch"><img src="icons/play-solid-full.png" alt="play-icon"> watch intro</button>
+                    </div>
+                </div>
+
+                <div class="image">
+                    <div class="img">
+                        <span>featured</span>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+    </div>
+
+    <section class="articles-section" id="articales-section">
+        <div class="articles display-flex-between width-section">
+
+            <div class="latest">
+
+                <div class="title-art">
+
+                    <h1 style="color: var(--head-txt);">LATEST ARTICLES</h1>
+
+                    <span style="color: var(--txt-author);">🔥 FRESH CONTENT</span>
+
+                </div>
+
+                <div class="articale">
+
+                    <div class="card-art display-flex-between">
+
+                        <div class="image-card">
+                           <div class="img-art">
+                            <img src="images/user-engagement-2.jpg" alt="user-img">
+                                
+                            <span>new</span>
+                           </div>
+
+                        </div>
+
+                        <div class="info-card">
+
+                            <span>TECH</span>
+
+                            <h4 id="h-red">Why Your Website Needs More Edge</h4>
+
+                            <p>Exploring the psychological impact of bold, unapologetic design choices on user engagement and brand perception in the digital age.</p>
+
+                            <ul class="display-flex-between">
+                                <li><img src="icons/user-solid-full.png" alt="user-icon"> BY ALEX BRUTAL</li>
+                                <li><img src="icons/calendar-solid-full.png" alt="date-icon"> JAN 8, 2025</li>
+                                <li><img src="icons/clock-solid-full.png" alt="clock-icon"> 5 MIN READ</li>
+                                <li id="heart-red"><img src="icons/heart-solid-full-red.png" alt="heart-icon"> 127</li>
+                            </ul>
+
+                        </div>
+                    </div>
+
+                     <div class="card-art display-flex-between">
+
+                        <div class="image-card">
+                           <div class="img-art">
+                            <img src="images/guide-to-typography.avif" alt="photo">
+
+                           <span style="background-color: rgb(40, 133, 226);">hot</span>
+                           </div>
+                        </div>
+
+                        <div class="info-card">
+
+                            <span style="background-color: rgb(103, 231, 231);">design</span>
+
+                            <h4 id="h-blue">Typography That Screams</h4>
+
+                            <p>How to choose and implement bold typography that commands attention without sacrificing readability or user experience.</p>
+
+                            <ul class="display-flex-between">
+                                <li><img src="icons/user-solid-full.png" alt="user-icon"> BY Arnold Reeve</li>
+                                <li><img src="icons/calendar-solid-full.png" alt="date-icon"> JAN 6, 2025</li>
+                                <li><img src="icons/clock-solid-full.png" alt="clock-icon"> 7 MIN READ</li>
+                                <li id="heart-red"><img src="icons/heart-solid-full-red.png" alt="heart-icon"> 89</li>
+                            </ul>
+
+                        </div>
+                    </div>
+
+                     <div class="card-art display-flex-between">
+
+                        <div class="image-card">
+                            <div class="img-art">
+                                <img src="images/anti-instagram.jpg" alt="anti-instagram-img">
+                             <span style="background-color: blueviolet;">viral</span>
+                            </div>
+                        </div>
+
+                        <div class="info-card">
+
+                            <span style="background-color: palevioletred;">culture</span>
+
+                            <h4 id="h-purple">The Anti-Instagram Movement</h4>
+
+                            <p>Young creators are abandoning polished feeds for raw, authentic content that celebrates imperfection and real human connection.</p>
+
+                            <ul class="display-flex-between">
+                                <li><img src="icons/user-solid-full.png" alt="user-icon"> BY MIKE EDGE</li>
+                                <li><img src="icons/calendar-solid-full.png" alt="date-icon"> JAN 4, 2025</li>
+                                <li><img src="icons/clock-solid-full.png" alt="clock-icon"> 4 MIN READ</li>
+                                <li id="heart-red"><img src="icons/heart-solid-full-red.png" alt="heart-icon"> 203</li>
+                            </ul>
+
+                        </div>
+                    </div>
+                    
+                </div>
+
+                <div class="bt-article">
+                    <button id="bt-article"><img src="icons/plus-solid-full.svg" alt="plus-icon"> load more articles</button>
+                </div>
+
+            </div>
+
+            <div class="trendingcategories">
+
+                <div class="trending-card">
+                    <h4>TRENDING NOW</h4>
+
+                    <div class="block-card1">
+                        <h1 style="color: rgb(223, 35, 35);">01</h1>
+
+                        <p id="p-red">The Death of Minimalism<span>12.5K reads • 🔥 Trending</span></p>
+                    </div>
+
+                    <div class="block-card2">
+                        <h1 style="color: rgb(40, 133, 226);">02</h1>
+
+                        <p id="p-blue">Chaos as a Design System<span>8.2K reads • ⚡ Rising</span></p>
+                    </div>
+
+                    <div class="block-card3">
+                        <h1 style="color: blueviolet;">03</h1>
+
+                        <p id="p-purple">Digital Rebellion<span>6.7K reads • 💥 Hot</span></p>
+                    </div>
+                </div>
+
+
+                <div class="category-card">
+
+                    <h4>CATEGORIES</h4>
+
+                    <ul>
+                        <li id="catg1">TECH (24)</li>
+                        <li id="catg2">DESIGN (18)</li>
+                        <li id="catg3">CULTURE (15)</li>
+                        <li id="catg4">OPINION (12)</li>
+                        <li id="catg5">TUTORIALS (9)</li>
+                    </ul>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="authors-section" id="authors-section">
+        <div class="authors width-section">
+
+            <div class="title-authors">
+
+                <h1>MEET THE AUTHORS</h1>
+
+                <p>The rebels behind the brutal truth</p>
+
+                <div class="line"></div>
+
+            </div>
+
+            <div class="authors-cards display-flex-between">
+
+                <div class="author-card ar-card1" style="background-color:var(--bac-card) ;">
+                    <div class="image-author-card">
+                        <span style="background-color: rgb(223, 35, 35);">FOUNDER</span>
+                        <img src="images/avatar-1.jpg" alt="user-photo">
+                    </div>
+
+                    <div class="info-author-card">
+                        <h3 id="h-ar-card1">ALEX BRUTAL</h3>
+
+                        <h5>Tech Critic & Design Rebel</h5>
+
+                        <p>Destroying conventional wisdom one article at a time. 10+ years fighting the good fight against boring design and corporate BS.</p>
+
+                      <div class="social-author-card">
+                           <div id="insta-icon-ar" class="icon-social"> <img  src="icons/instagram-brands-solid-full.png" alt="instagram"></div>
+                            <div id="liked-icon-ar" class="icon-social"><img  src="icons/linkedin-brands-solid-full.png" alt="linkedin"></div>
+                            <div id="twi-icon-ar" class="icon-social"><img  src="icons/twitter-brands-solid-full.png" alt="twitter"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="author-card ar-card2" style="background-color:var(--bac-card) ;">
+                    <div class="image-author-card">
+                        <span style="background-color: rgb(73, 180, 222);">LEAD</span>
+                        <img src="images/avatar-2.jpg" alt="user-photo">
+                    </div>
+
+                    <div class="info-author-card">
+                        <h3 id="h-ar-card2">Arnold Reeve</h3>
+
+                        <h5>UX Anarchist & Visual Provocateur</h5>
+
+                        <p>Challenging design norms and creating chaos that actually works. Former corporate designer turned rebel with a cause.</p>
+
+                      <div class="social-author-card">
+                           <div id="insta-icon-ar" class="icon-social"> <img  src="icons/instagram-brands-solid-full.png" alt="instagram"></div>
+                            <div id="liked-icon-ar" class="icon-social"><img  src="icons/linkedin-brands-solid-full.png" alt="linkedin"></div>
+                            <div id="twi-icon-ar" class="icon-social"><img  src="icons/twitter-brands-solid-full.png" alt="twitter"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="author-card ar-card3" style="background-color:var(--bac-card) ;">
+                    <div class="image-author-card">
+                        <span style="background-color: rgb(147, 54, 147);">VIRAL</span>
+                        <img src="images/avatar-3.jpg" alt="user-photo">
+                    </div>
+
+                    <div class="info-author-card">
+                        <h3 id="h-ar-card3">MIKE EDGE</h3>
+
+                        <h5>Cultural Critic & Trend Destroyer</h5>
+
+                        <p>Dissecting digital culture and exposing the truth behind viral trends. No filter, just facts that cut through the noise.</p>
+
+                         <div class="social-author-card">
+                           <div id="insta-icon-ar" class="icon-social"> <img  src="icons/instagram-brands-solid-full.png" alt="instagram"></div>
+                            <div id="liked-icon-ar" class="icon-social"><img  src="icons/linkedin-brands-solid-full.png" alt="linkedin"></div>
+                            <div id="twi-icon-ar" class="icon-social"><img  src="icons/twitter-brands-solid-full.png" alt="twitter"></div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+   <section class="communty-section" id="communty-section">
+    <div class="communty width-section">
+
+        <div class="title-comm">
+
+            <h1>JOIN THE REBELLION</h1>
+
+            <p>Where rebels gather to change the digital world</p>
+
+            <div class="line"></div>
+
+        </div>
+
+        <div class="sections display-flex-between">
+
+            <div class="sec-comm1">
+
+                <h1>BECOME PART OF SOMETHING BIGGER</h1>
+
+                <p class="p-comm1">Join thousands of designers, developers, and digital rebels who are tired of the same old boring content. Our community is where raw ideas meet bold execution and real change happens.</p>
+
+                <ul>
+                    <li>
+                        <div class="mark" style="background-color: rgb(237, 60, 60);">
+                            <img src="icons/check-solid-full.png" alt="check-mark">
+                        </div>
+                        <p>Weekly brutal insights newsletter with exclusive content</p>
+                    </li>
+
+                    <li>
+                        <div class="mark" style="background-color: rgb(110, 205, 243);">
+                            <img src="icons/discord-brands-solid-full.png" alt="check-mark">
+                        </div>
+                        <p>Exclusive community Discord access for real-time discussions</p>
+                    </li>
+
+                    <li>
+                        <div class="mark" style="background-color: rgb(226, 24, 226);">
+                            <img src="icons/star-solid-full-white.png" alt="check-mark">
+                        </div>
+                        <p>Early access to new articles before they go public</p>
+                    </li>
+
+                    <li>
+                        <div class="mark" style="background-color: rgb(50, 161, 50);">
+                            <img src="icons/pen-solid-full.png" alt="check-mark">
+                        </div>
+                        <p>Submit your own brutal takes and get featured</p>
+                    </li>
+                </ul>
+
+                <div class="bt-comm">
+                    <button id="bt-comm"><img src="icons/rocket-solid-full.png" alt="icon"> join now - it's free</button>
+                </div>
+
+            </div>
+
+
+            <div class="sec-comm2">
+
+                <h1>WHAT REBELS ARE SAYING</h1>
+
+                <div class="cards-comm">
+
+                    <div class="comm-card" style="background-color: rgb(245, 224, 224);">
+                        <p>"Finally, a blog that tells it like it is. No corporate BS, just pure truth about what's really happening in tech. This is the wake-up call our industry needed."</p>
+
+                        <div class="img-comm-card">
+                            <img src="images/avatar-4.avif" alt="user-img">
+
+                            <p>Mark T.<span>Senior Designer at Meta</span></p>
+                        </div>
+                    </div>
+
+                    <div class="comm-card" style="background-color: rgb(222, 241, 248);">
+                        <p>"Finally, a blog that tells it like it is. No corporate BS, just pure truth about what's really happening in tech. This is the wake-up call our industry needed."</p>
+
+                        <div class="img-comm-card">
+                            <img src="images/avatar-5.jpg" alt="user-img">
+
+                            <p>ALEX M.<span>Lead Developer at Stripe</span></p>
+                        </div>
+                    </div>
+
+                    <div class="comm-card" style="background-color: rgb(230, 218, 242);">
+                        <p>"The most authentic voice in digital culture. Every article challenges my assumptions and makes me think differently about the work I do."</p>
+
+                        <div class="img-comm-card">
+                            <img src="images/avatar-6.avif" alt="user-img">
+
+                            <p>James K.<span>Creative Director at Adobe</span></p>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+   </section> 
+
+   <footer>
+    <div class="footer width-section">
+
+       <div class="footer-up display-flex-between">
+
+         <div class="sec-foot1">
+
+            <h1><div class="icon-foot"><img src="icons/pen-nib-solid-full.png" alt="pen-icon"></div> THE UX REVIEW</h1>
+
+            <p>Raw, unfiltered thoughts on tech, design, and digital culture. No compromise, no corporate speak, just brutal truth that matters.</p>
+
+
+        </div>
+
+        <div class="sec-foot2">
+
+            <ul>
+                <li id="title-ul">CATEGORIES</li>
+                <li><a href="#">tech</a></li>
+                <li><a href="#">design</a></li>
+                <li><a href="#">culture</a></li>
+                <li><a href="#">opinion</a></li>
+                <li><a href="#">TUTORIALS</a></li>
+            </ul>
+
+        </div>
+
+        <div class="sec-foot3">
+
+            <h4>NEWSLETTER</h4>
+
+            <p>Get brutal insights delivered weekly. No spam, just truth that cuts through the noise.</p>
+
+            <div class="input">
+                <input type="text" placeholder="your email address">
+                <button id="bt-input">subscribe</button>
+            </div>
+        </div>
+
+       </div>
+
+        <div class="footer-end display-flex-between">
+
+        <h5>© 2025 The UX Review. ALL RIGHTS RESERVED. STAY BRUTAL.</h5>
+
+        <ul>
+            <li><a href="#">privacy policy</a></li>
+            <li><a href="#">terms of use</a></li>
+            <li><a href="#">cookie policy</a></li>
+        </ul>
+
+        </div>
+
+    </div>
+   </footer>
+
+   </div> 
+</body>
+</html>

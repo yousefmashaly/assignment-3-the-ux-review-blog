@@ -1,0 +1,470 @@
+
+@media  screen and (max-width:640px) {
+    
+    /*navbar*/
+    .navbar .logo{
+        font-size: 25px;
+    }
+    .navbar ul{
+        display: none;
+    }
+    .bt-nav{
+        display: none;
+    }
+
+
+    /*hero-section*/
+    .hero{
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+
+    /*articales-section*/
+    .articles{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 60px;
+    }
+
+    .articles .latest .title-art h1{
+        font-size: 36px;
+    }
+
+    .articles .latest .title-art span{
+        font-size: 12px;
+    }
+
+    .articles .latest .articale .card-art{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .articale .card-art .info-card ul{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 7px;
+    }
+
+    .trendingcategories{
+        width: 100%;
+       margin: 1px auto;
+    }
+
+
+    /*author-section*/
+    .authors-cards{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .author-card{
+        width: 100%;
+    }
+
+    .author-card .info-author-card p{
+        max-width: 95%;
+    }
+
+
+    /*coummunty-section*/
+    .communty .sections{
+        flex-direction: column;
+        gap: 20px
+    }
+
+
+    /*footer*/
+    footer .footer-up{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+     footer .footer-end{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-end h5{
+        font-size: 16px;
+    }
+
+    .footer-end ul{
+        justify-content: center;
+    }
+
+}
+
+
+
+@media  screen and (min-width:640px) {
+
+     /*navbar*/
+    .navbar .logo{
+        font-size: 25px;
+    }
+    .navbar ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-start;
+        gap: 20px;
+        position: fixed;
+        top: 0;
+        right: -373px;
+        padding: 20px;
+        padding-top: 105px;
+        background-color: #fff;
+        width: 280px;
+        height: 100vh;
+        border-left: 5px solid black;
+        border-right: 5px solid black;
+        transition: 0.3s;
+    }
+    .navbar ul a{
+        font-size: 20px;
+        font-weight: bold;
+    }
+    .navbar:has(#bt-ul:checked) ul {
+        right: 73px;
+    }
+    .bt-nav{
+        display: flex;
+        position: fixed;
+        top: 450px;
+        right: -210px;
+        padding: 12px 24px;
+        font-size: 18px;
+        font-weight: bold;
+        border-radius: 1px;
+        border: 3px solid black;
+        box-shadow: 3px 3px 0 0 black;
+        transition: 0.3s;
+    }
+    .bt-nav:hover{
+        transform: translate(3px,3px);
+        cursor: pointer;
+        box-shadow: 0 0 0 0 black;
+    }
+    .navbar:has(#bt-ul:checked) .bt-nav{
+        right: 110px;
+    }
+    label{
+        display: block;
+        color: black;
+        background-color: #fff;
+        border: 2px solid black;
+        box-shadow: 1.5px 1.5px 0 0 black;
+        width: 35px ;
+        height: 35px;
+        border-radius: 3px;
+        padding: -5px;
+        transition: 0.3s;
+        position: relative;
+        z-index: 2000;
+    }
+
+
+    /*hero-section*/
+    .hero{
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .content .p-hero{
+        max-width: 100%;
+    }
+
+    .image .img{
+        width: 100%;
+    }
+
+
+    /*articales-section*/
+    .articles{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 60px;
+    }
+
+    .articles .latest .title-art h1{
+        font-size: 36px;
+    }
+
+    .articles .latest .title-art span{
+        font-size: 12px;
+    }
+
+    .articles .latest .articale .card-art{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .articale .card-art .info-card ul{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 7px;
+    }
+
+    .trendingcategories{
+        width: 100%;
+       margin: 1px auto;
+    }
+
+
+    /*author-section*/
+    .authors-cards{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .author-card{
+        width: 100%;
+    }
+
+    .author-card .info-author-card p{
+        max-width: 95%;
+    }
+
+
+    /*coummunty-section*/
+    .communty .sections{
+        flex-direction: column;
+        gap: 20px
+    }
+
+
+    /*footer*/
+    footer .footer-up{
+        flex-direction: column;
+        gap: 25px;
+    }
+
+     footer .footer-end{
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .footer-end h5{
+        font-size: 16px;
+    }
+
+    .footer-end ul{
+        justify-content: center;
+    }
+
+}
+
+
+
+@media  screen and (min-width:1024px) {
+
+    /*navbar*/
+   
+     .navbar:has(#bt-ul:checked) ul {
+        right: 73px;
+    }
+     label{
+        display: block;
+        color: black;
+        background-color: #fff;
+        border: 2px solid black;
+        box-shadow: 1.5px 1.5px 0 0 black;
+        width: 35px ;
+        height: 35px;
+        border-radius: 3px;
+        padding: -5px;
+        transition: 0.3s;
+        position: relative;
+        z-index: 2000;
+    }
+
+
+    /*hero-section*/
+    .hero{
+        display: flex;
+        flex-direction: row;
+        
+    }
+
+    .content .p-hero{
+        max-width: 570px;
+    }
+
+    .image .img{
+        width: 443px;
+        height: 390px;
+    }
+
+    .content .bt-hero{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+
+    /*articales-section*/
+    .articles{
+        display: flex;
+        flex-direction: row;
+        
+    }
+
+    .articles .latest .title-art h1{
+        font-size: 36px;
+    }
+
+    .articles .latest .title-art span{
+        font-size: 12px;
+    }
+
+    .articles .latest .articale .card-art{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    .articale .card-art .info-card ul{
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 7px;
+    }
+
+    .trendingcategories{
+       margin: 1px auto;
+       min-width: 300px;
+       max-width: 390px;
+    }
+
+
+    /*author-section*/
+    .authors-cards{
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 20px;
+    }
+
+    .author-card{
+        width: 45%;
+    }
+
+    .author-card .info-author-card p{
+        max-width: 95%;
+    }
+
+
+    /*coummunty-section*/
+    .communty .sections{
+        flex-direction: row;
+        
+    }
+
+
+    /*footer*/
+    footer .footer-up{
+        flex-direction: row;
+    }
+
+     footer .footer-end{
+        flex-direction: row;
+        gap: 15px;
+    }
+
+    .footer-end h5{
+        font-size: 16px;
+    }
+
+}
+
+
+
+@media screen and (min-width:1280px) {
+
+    /*navbar*/
+    .navbar ul{
+        display: flex;
+        flex-direction: row;
+        position: static;
+        width: auto;
+        height: auto;
+        background-color: #fff;
+        padding: 0;
+        border: none;
+        right: auto;
+    }
+    .navbar ul a{
+        font-size: 14px;
+        font-weight: 500;
+    }
+    .bt-nav{
+        display: block;
+        position: static;
+        right: auto;
+        padding: 12px 24px;
+        font-size: 14px;
+        font-weight: bold;
+        border-radius: 20px;
+        border: 2px solid black;
+        transition: 0.3s;
+        box-shadow: 0 0 0 0 black;
+    }
+    label{
+        display: none;
+    }
+
+
+    /*hero*/
+    .content .bt-hero{
+        flex-direction: row;
+    }
+
+
+    /*articale*/
+    .articles .latest .articale .card-art{
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        gap: 25px;
+    }
+    .articale .card-art .info-card ul{
+        flex-direction: row;
+        align-items: center;
+        gap: 7px;
+    }
+
+
+    /*authors*/
+     .authors-cards{
+        display: flex;
+        justify-content: center;
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .author-card{
+        width: 32%;
+    }
+    }
+    
+
+
+
+
+
+
+
